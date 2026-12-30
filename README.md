@@ -1,6 +1,6 @@
 ## Hi, I'm Moazar Mohamed 👋
 
-I'm a software developer and a student at Kigali Independent University (ULK), based in Kigali, Rwanda. I build web and mobile apps that work in both Arabic and English.
+I'm a software developer and a student at Kigali Independent University (ULK), based in Kigali, Rwanda. My field is data analysis, and I also build web and mobile apps that work in both Arabic and English.
 
 ### Projects
 
